@@ -1,4 +1,4 @@
-# Free Historical WHOIS Data API
+# WHOIS History
 
 Access archived WHOIS records for any domain name through the WhoisDataCenter Historical WHOIS API.
 
